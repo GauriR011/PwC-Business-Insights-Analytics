@@ -1,4 +1,5 @@
 # Business Insights & Analytics Dashboard Suite
+<p align="center"><img width="650" height="360" alt="image" src="https://github.com/user-attachments/assets/af61322f-97d4-456b-9313-c2716f765729" /></p>
 
 ## Project Overview
 
