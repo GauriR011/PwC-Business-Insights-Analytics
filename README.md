@@ -51,6 +51,8 @@ Created visualizations for the following KPIs:
 - Agent performance (average handle time vs. calls answered).
 - Overall customer satisfaction trends.
 
+![Call Center](Dashboard_Previews/task_1.png)
+
 ### 2. Customer Retention & Churn Analysis
 Explored customer retention metrics and churn-related patterns to understand customer attrition. The dashboard provides visibility into customer retention trends and highlights indicators that can help businesses identify opportunities to improve customer engagement and retention.
 
