@@ -1,5 +1,5 @@
 # Business Insights & Analytics Dashboard Suite
-<p style="text-align: center;">
+<p align= center>
   <img width="650" height="360" alt="thumbnail" src="Dashboard_Previews/thumbnail.png" />
 </p>
 
