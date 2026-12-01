@@ -1,5 +1,7 @@
 # Business Insights & Analytics Dashboard Suite
-<p align="center"><img width="650" height="360" alt="image" src="https://github.com/user-attachments/assets/af61322f-97d4-456b-9313-c2716f765729" /></p>
+<p style="text-align: center;">
+  <img width="650" height="360" alt="thumbnail" src="Dashboard_Previews/thumbnail.png" />
+</p>
 
 ## Project Overview
 
@@ -39,9 +41,9 @@ Business-Insights-Analytics/
 ```
 
 
-## Dashboards
+# Dashboards
 
-### 1. Call Center Performance Analysis
+## 1. Call Center Performance Analysis
 Evaluates call center operations and customer service performance. The analysis covers call volumes, answered and abandoned calls, average speed of answer, agent performance, and customer satisfaction.
    
 Created visualizations for the following KPIs:      
@@ -53,12 +55,12 @@ Created visualizations for the following KPIs:
 
 ![Call Center](Dashboard_Previews/task_1.png)
 
-### 2. Customer Retention & Churn Analysis
+## 2. Customer Retention & Churn Analysis
 Explored customer retention metrics and churn-related patterns to understand customer attrition. The dashboard provides visibility into customer retention trends and highlights indicators that can help businesses identify opportunities to improve customer engagement and retention.
 
 ![Customer Retention & Churn Analysis](Dashboard_Previews/task_2.png)
 
-### 3. Workforce Diversity & Inclusion Analysis
+## 3. Workforce Diversity & Inclusion Analysis
 Analyzed HR data to evaluate workforce diversity and gender-related trends across hiring, promotions, turnover, and performance. The analysis highlights potential gaps in workforce representation and areas where organizations can improve diversity and inclusion initiatives.
 
 **KPI Definition:**
@@ -66,6 +68,10 @@ Calculated metrics for hiring, promotion, turnover, and performance, including:
 - Percentage of women and men hired/promoted.
 - Turnover rates.
 - Performance ratings by gender.
+
+![Hiring, Promotions, Turnover Rate](Dashboard_Previews/task_3_1.png)
+
+![Performance Rating, Gender Balance, Age Group](Dashboard_Previews/task_3_2.png)
 
 ## Tools & Technologies
 
@@ -84,8 +90,5 @@ Calculated metrics for hiring, promotion, turnover, and performance, including:
 - Interactive dashboard design
 - Translating analytical findings into business insights
 
-## Project Outcome
-
-The project demonstrates how business data can be transformed into interactive reports that make complex information easier to understand. Each dashboard addresses a different business function and provides a visual foundation for monitoring performance, identifying trends, and supporting informed decision-making.
 
 *Project developed as part of the PwC Power BI Virtual Case Experience on Forage.*
